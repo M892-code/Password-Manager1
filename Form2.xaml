@@ -1,0 +1,32 @@
+﻿<Window x:Class="WpfApp1.Form2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="Form2" Height="450" Width="800">
+    <Grid>
+        <TextBox x:Name="Name1" HorizontalAlignment="Left" Margin="190,89,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="465" Height="40" TextChanged="TextBox_TextChanged" FontSize="24" FontFamily="Franklin Gothic Heavy">
+            <UIElement.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </UIElement.RenderTransform>
+        </TextBox>
+        <Button x:Name="Save" Content="SAVE" HorizontalAlignment="Left" Margin="240,269,0,0" VerticalAlignment="Top" Height="60" Width="130" FontSize="36" Click="Save_Click_1" RenderTransformOrigin="0.5,1.084" Background="#FF7DD700"/>
+        <Button x:Name="DeleteButton" Content="DELET" HorizontalAlignment="Left" Height="60" Margin="465,269,0,0" VerticalAlignment="Top" Width="130" Click="DeleteButton_Click" FontSize="36" RenderTransformOrigin="3.962,0.751" Background="#FF030303" Foreground="Red"/>
+        <Label Content="APP Name:" HorizontalAlignment="Left" Margin="30,89,0,0" VerticalAlignment="Top" Height="41" Width="130" FontSize="20" FontFamily="Arial Black"/>
+        <Label Content="Password:" HorizontalAlignment="Left" Margin="35,209,0,0" VerticalAlignment="Top" Width="135" Height="35" FontSize="22" FontFamily="Arial Black"/>
+        <PasswordBox x:Name="Password1" HorizontalAlignment="Left" Height="35" Margin="190,209,0,0" VerticalAlignment="Top" Width="475" FontSize="24" FontFamily="Franklin Gothic Heavy"/>
+        <TextBox x:Name="VisiblePassword1" Grid.Column="0" Margin="5" Height="30" 
+             Visibility="Collapsed" Background="LightYellow"/>
+        <Button x:Name="ToggleButton1" Content="👁" 
+            Width="40" Margin="625,209,135,0" Click="TogglePassword1_Click" RenderTransformOrigin="3.625,0.531" Height="35" VerticalAlignment="Top" FontSize="16" Background="#FFC7C7C7"/>
+        <Button x:Name="End" Content="END" HorizontalAlignment="Left" Margin="358,354,0,0" VerticalAlignment="Top" Height="50" Width="122" Background="#FFFF0E0E" FontSize="36" FontFamily="Franklin Gothic Demi" Click="End_Click"/>
+
+    </Grid>
+</Window>
